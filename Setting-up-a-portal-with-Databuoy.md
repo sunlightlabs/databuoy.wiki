@@ -1,0 +1,51 @@
+This guide walks through creating a data portal with Databuoy. By the end, you will have a public, searchable data portal. The steps are:
+
+1. Create a public Google spreadsheet whose contents you control
+2. Fork the Databuoy repository
+3. Edit the Databuoy repository's `spreadsheet_url` file to point to your Google spreadsheet
+
+## Step 1: create a public Google spreadsheet whose contents you control*
+
+Databuoy works by pulling in a data catalog from a spreadsheet, and Google spreadsheets make collaborating on spreadsheets very easy. 
+
+First, [register](https://accounts.google.com/signUp?service=mail) for a Google account, then visit this [example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0).
+
+Next, copy that [example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) into your own account:
+
+![dropdown selection](https://api.monosnap.com/rpc/file/download?id=KZ1O59eGNXmr6mbP8Sf2bDxcQK8rUt)
+***
+Next, publish your Google spreadsheet to the web (from here on out, **this document is public**):
+
+![image](https://api.monosnap.com/rpc/file/download?id=wYQstpMvIEYkmR65NtdoU38Q3P12WV)
+***
+![image](https://api.monosnap.com/rpc/file/download?id=xrNASMnj9MggE8q2acxcVHMrjy1mFa)
+
+## Step 2: fork the Databuoy repository
+
+Now that you have a public Google spreadsheet, you'll need your own copy of the Databuoy code to show users the data that spreadsheet holds.
+
+First, [join GitHub](https://github.com/join) if you don't have an account. Choose the free plan.
+
+Next, visit the [main Databuoy repository](https://github.com/sunlightlabs/databuoy) and click "fork":
+
+![fork image](https://api.monosnap.com/rpc/file/download?id=YuX8yGAHsnGV1dkiBPZcIA0ADVLL4O)
+
+You now have your own copy of the Databuoy code!
+
+## Step 3: Edit the Databuoy repository's `spreadsheet_url` file to point to your Google spreadsheet
+
+Now, all that's left to do is hook up your copy of Databuoy to your spreadsheet.
+
+First, click on the `spreadsheet_url` file:
+
+![pick file](https://api.monosnap.com/rpc/file/download?id=b8PsXPTKwS4Q01VntK5Y4tY4e4GTrJ)
+***
+
+Next, click the pencil icon to edit that file:
+
+![pencil icon](https://api.monosnap.com/rpc/file/download?id=DywgUkCBYGgpwNSfg8f7E2BcfTSWP8)
+***
+
+Next, paste in your spreadsheet's *published* URL, fill out the 'propose file change' field, and click 'propose file change':
+
+![propose file change](https://api.monosnap.com/rpc/file/download?id=BjpYsQ3nOmXDyBRuNGX4SLCwPNO4aI)
