@@ -1,4 +1,4 @@
-This guide walks through creating a data portal with Databuoy. It assumes no knowledge of software development or version control. By the end, you will have a public, searchable data portal. The steps are:
+This guide walks through creating a data catalog with Databuoy. It assumes no knowledge of software development or version control. By the end, you will have a public, searchable data catalog. The steps are:
 
 1. Create a public Google spreadsheet ("Google Sheet") whose contents you control
 2. Make a copy of Databuoy's code for your own use
