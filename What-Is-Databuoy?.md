@@ -8,8 +8,8 @@ Databuoy draws its data from a publicly viewable spreadsheet. Whenever that spre
 
 ### How does the website get online?
 
-Databuoy uses [GitHub Pages](https://pages.github.com/) to _automatically_ provide a free, publicly-accessible website. By copying Databuoy's open-source code on GitHub ("[forking](https://help.github.com/articles/fork-a-repo/)" it) and pasting your spreadsheet's URL into the `google_sheet_url` file, you'll have a website at `https://your_github_username.github.io/databuoy` (see the configuration section below). You can even [set up](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/) a custom domain name!
+Databuoy uses [GitHub Pages](https://pages.github.com/) to _automatically_ provide a free, publicly-accessible website. By copying Databuoy's open-source code on GitHub ("[forking](https://help.github.com/articles/fork-a-repo/)" it) and pasting your spreadsheet's URL into the `google_sheet_url` file, you'll have a website at `https://your_github_username.github.io/databuoy`. You can even [set up](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/) a custom domain name!
 
-### Configuration
+### Does my spreadsheet need a particular format?
 
-To get your own version online, all you need to do is copy ("[fork](https://help.github.com/articles/fork-a-repo/)") this code and do [some basic setup](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets). From there, you just need to fill out your spreadsheet.
+Yes! You should just make a copy [this example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) whose columns are based on the US Federal Government's [Project Open Data Metadata Schema v1.1](https://project-open-data.cio.gov/v1.1/schema).
