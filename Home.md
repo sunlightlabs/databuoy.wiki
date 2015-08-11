@@ -5,6 +5,6 @@ Welcome to the Databuoy Wiki, where you can find information about the Databuoy 
 * [When should I use Databuoy](https://github.com/sunlightlabs/databuoy/wiki/When-should-I-use-Databuoy%3F)?
 * [Should I use Databuoy instead of CKAN or Socrata](https://github.com/sunlightlabs/databuoy/wiki/Should-I-use-Databuoy-instead-of-CKAN-or-Socrata%3F)?
 
-## Setting up Databuoy
+## Configuration
 * [Setting up a catalog with Databuoy and Google Sheets](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets)
 
