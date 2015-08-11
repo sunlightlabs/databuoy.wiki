@@ -2,4 +2,4 @@ Databuoy is not a replacement for full-fledged data portals like CKAN and Socrat
 
 * creating a quick, standards-compliant data catalog that anyone can view
 * quickly creating collections of datasets for specific audiences or purposes
-* helping an agency collaborate on a data inventory and instantly visualize results
+* collaborating on a data inventory and instantly visualizing the results
