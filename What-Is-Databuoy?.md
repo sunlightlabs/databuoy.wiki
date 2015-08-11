@@ -12,4 +12,4 @@ Databuoy uses [GitHub Pages](https://pages.github.com/) to _automatically_ provi
 
 ### Configuration
 
-To get your own version online, all you need to do is copy (["fork"](https://help.github.com/articles/fork-a-repo/)) this code and do [some basic setup](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets). From there, you just need to fill out your spreadsheet.
+To get your own version online, all you need to do is copy ("[fork](https://help.github.com/articles/fork-a-repo/)") this code and do [some basic setup](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets). From there, you just need to fill out your spreadsheet.
