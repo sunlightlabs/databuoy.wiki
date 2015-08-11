@@ -1,12 +1,12 @@
 This guide walks through creating a data portal with Databuoy. It assumes no knowledge of software development or version control. By the end, you will have a public, searchable data portal. The steps are:
 
-1. Create a public Google spreadsheet whose contents you control
-2. Fork the Databuoy repository
-3. Edit the Databuoy repository's `spreadsheet_url` file to point to your Google spreadsheet
+1. Create a public Google spreadsheet ("Google Sheet") whose contents you control
+2. Make a copy of Databuoy's code for your own use
+3. Edit your code's `spreadsheet_url` file to point to your Google spreadsheet
 
-## Step 1: create a public Google spreadsheet whose contents you control*
+## Step 1: create a public Google Sheet whose contents you control
 
-Databuoy works by pulling in a data catalog from a spreadsheet, and Google spreadsheets make collaborating on spreadsheets very easy. 
+Databuoy works by pulling in a data catalog from a spreadsheet, and Google Sheets makes collaborating on spreadsheets very easy (you can also use a [plain old CSV spreadsheet if you prefer](#)). Here is how to create your own data inventory Google Sheet that will work with Databuoy:
 
 First, [register](https://accounts.google.com/signUp?service=mail) for a Google account, then visit this [example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0).
 
@@ -46,6 +46,6 @@ Next, click the pencil icon to edit that file:
 ![pencil icon](https://api.monosnap.com/rpc/file/download?id=DywgUkCBYGgpwNSfg8f7E2BcfTSWP8)
 ***
 
-Next, paste in your spreadsheet's *published* URL, fill out the 'propose file change' field, and click 'propose file change':
+Next, _replace_ the Google url in the text area with your spreadsheet's *published* URL (click here for help finding this), then save your changes by adding a commit message and clicking "Commit changes":
 
-![propose file change](https://api.monosnap.com/rpc/file/download?id=BjpYsQ3nOmXDyBRuNGX4SLCwPNO4aI)
+![commit message](https://api.monosnap.com/rpc/file/download?id=hdB0yXoCoVOF8KDL1B0AUyVvplfqSH)
