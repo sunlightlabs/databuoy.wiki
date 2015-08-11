@@ -8,7 +8,7 @@ Databuoy draws its data from a publicly viewable spreadsheet. Whenever that spre
 
 ### How does the website get online?
 
-Databuoy uses [GitHub Pages](https://pages.github.com/) to automatically provide a free, publicly-accessible websites. By copying Databuoy's open-source code on GitHub ("[forking](https://help.github.com/articles/fork-a-repo/)" it) and pasting your spreadsheet's URL into the `google_sheet_url` file, you'll have a website at `your_github_username.github.io/databuoy` (see the configuration section below).
+Databuoy uses [GitHub Pages](https://pages.github.com/) to _automatically_ provide a free, publicly-accessible websites. By copying Databuoy's open-source code on GitHub ("[forking](https://help.github.com/articles/fork-a-repo/)" it) and pasting your spreadsheet's URL into the `google_sheet_url` file, you'll have a website at `your_github_username.github.io/databuoy` (see the configuration section below).
 
 You can even [set up](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/) a custom domain name!
 
