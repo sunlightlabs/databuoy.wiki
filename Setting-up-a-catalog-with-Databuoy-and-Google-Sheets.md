@@ -2,7 +2,7 @@ This guide walks through creating a data catalog with Databuoy and Google Sheets
 
 1. Create a public Google spreadsheet ("Google Sheet") whose contents you control
 2. Make a copy of Databuoy's code for your own use
-3. Edit your code's `spreadsheet_url` file to point to your Google spreadsheet
+3. Edit your code's `google_spreadsheet_url` file to point to your Google spreadsheet
 
 ## Step 1: create a public Google Sheet whose contents you control
 
