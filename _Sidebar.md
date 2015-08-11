@@ -1,6 +1,6 @@
 ## General information
 * [What is Databuoy](https://github.com/sunlightlabs/databuoy/wiki/What-Is-Databuoy%3F)?
-* Why should I use Databuoy?
+* [When should I use Databuoy](https://github.com/sunlightlabs/databuoy/wiki/When-should-I-use-Databuoy%3F)?
 * [Should I use Databuoy instead of CKAN or Socrata](https://github.com/sunlightlabs/databuoy/wiki/Should-I-use-Databuoy-instead-of-CKAN-or-Socrata%3F)?
 
 ## Setting up Databuoy
