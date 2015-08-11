@@ -10,7 +10,7 @@ Databuoy works by pulling in a data catalog from a spreadsheet, and Google Sheet
 
 First, [register](https://accounts.google.com/signUp?service=mail) for a Google account, then visit this [example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0).
 
-Next, copy that [example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) into your own account:
+Next, copy that [example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) into your own Google account:
 
 ![dropdown selection](https://api.monosnap.com/rpc/file/download?id=KZ1O59eGNXmr6mbP8Sf2bDxcQK8rUt)
 ***
@@ -24,7 +24,7 @@ Next, publish your Google spreadsheet to the web (from here on out, **this docum
 
 Now that you have a public Google spreadsheet, you'll need your own copy of the Databuoy code to show users the data that spreadsheet holds.
 
-First, [join GitHub](https://github.com/join) if you don't have an account. Choose the free plan.
+First, [join GitHub](https://github.com/join) if you don't have an account. Choose the free plan. **You must confirm your email address; otherwise you'll have to repeat this process**.
 
 Next, visit the [main Databuoy repository](https://github.com/sunlightlabs/databuoy) and click "fork":
 
@@ -32,9 +32,9 @@ Next, visit the [main Databuoy repository](https://github.com/sunlightlabs/datab
 
 You now have your own copy of the Databuoy code!
 
-## Step 3: Edit the Databuoy repository's `spreadsheet_url` file to point to your Google spreadsheet
+## Step 3: Edit your copy of Databuoy's `spreadsheet_url` file to point to your Google spreadsheet
 
-Now, all that's left to do is hook up your copy of Databuoy to your spreadsheet.
+Now, all that's left to do is hook up your copy of Databuoy to your Google Sheet.
 
 First, click on the `spreadsheet_url` file:
 
@@ -46,6 +46,14 @@ Next, click the pencil icon to edit that file:
 ![pencil icon](https://api.monosnap.com/rpc/file/download?id=DywgUkCBYGgpwNSfg8f7E2BcfTSWP8)
 ***
 
-Next, _replace_ the Google url in the text area with your spreadsheet's *published* URL (click here for help finding this), then save your changes by adding a commit message and clicking "Commit changes":
+Next, _replace_ the Google url in the text area with your spreadsheet's *published* URL (click [here](#) for help finding this), then save your changes by adding a commit message and clicking "Commit changes":
 
 ![commit message](https://api.monosnap.com/rpc/file/download?id=hdB0yXoCoVOF8KDL1B0AUyVvplfqSH)
+
+## That's it!
+
+Visit `replace_this_part_with_your_github_username.github.io/databuoy`, and you should see the data from your sample spreadsheet. Try editing one of the sample rows in your Google Sheet and refreshing your Databuoy URL — if the data updates to reflect your sample spreadsheet's data, everything's all set up!
+
+## What's next?
+
+Fill out your spreadsheet with information about your datasets! Click [here](#) for guidance on that front.
