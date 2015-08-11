@@ -1,4 +1,4 @@
-Welcome to the Databuoy Wiki, where you can find information about the Databuoy data catalog. If you don't 
+Welcome to the Databuoy Wiki, where you can find information about the Databuoy data catalog.
 
 ## General information
 * What is Databuoy?
