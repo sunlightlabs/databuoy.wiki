@@ -3,7 +3,7 @@ Welcome to the Databuoy Wiki, where you can find information about the Databuoy 
 ## General information
 * What is Databuoy?
 * Why should I use Databuoy?
-* Should I use Databuoy instead of CKAN or Socrata?
+* [Should I use Databuoy instead of CKAN or Socrata](https://github.com/sunlightlabs/databuoy/wiki/Home)?
 
 ## Setting up Databuoy
 
