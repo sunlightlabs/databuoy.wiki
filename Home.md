@@ -1,2 +1,10 @@
+Welcome to the Databuoy Wiki, where you can find information about the Databuoy data catalog. If you don't 
 
-[Setting up a catalog with Databuoy and Google Sheets](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets)
+## General information
+* What is Databuoy?
+* Why should I use Databuoy?
+* Should I use Databuoy instead of CKAN or Socrata?
+
+## Setting up Databuoy
+
+* [Setting up a catalog with Databuoy and Google Sheets](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets)
