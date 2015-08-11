@@ -13,3 +13,7 @@ Databuoy uses [GitHub Pages](https://pages.github.com/) to _automatically_ provi
 ### Does my spreadsheet need a particular format?
 
 Yes! You should just make a copy [this example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) whose columns are based on the US Federal Government's [Project Open Data Metadata Schema v1.1](https://project-open-data.cio.gov/v1.1/schema).
+
+### How do I start?
+
+Check out our [setup guide](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets).
