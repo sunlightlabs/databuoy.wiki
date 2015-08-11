@@ -4,7 +4,7 @@ With Databuoy, [this spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mS
 
 ### What does it mean that Databuoy is spreadsheet-backed?
 
-Databuoy draws its data from a publicly viewable spreadsheet. Whenever that spreadsheet is updated, the website will be updated as well. That spreadsheet can either be in the form of a [Google Sheet](https://www.google.com/sheets/about/) (which updates automatically) or a `.csv` file (which must be manually updated). 
+Databuoy draws its data from a publicly viewable spreadsheet. Whenever that spreadsheet is updated, the website will be updated as well. That spreadsheet can either be in the form of a [Google Sheet](https://www.google.com/sheets/about/) (which updates automatically) or a `.csv` file (which must be manually updated on GitHub). 
 
 ### How does the website get online?
 
