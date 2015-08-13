@@ -2,7 +2,7 @@ This guide walks through creating a data catalog with Databuoy and Google Sheets
 
 1. Create a public Google spreadsheet ("Google Sheet") whose contents you control
 2. Make a copy of Databuoy's code for your own use
-3. Edit your code's `google_spreadsheet_url` file to point to your Google spreadsheet
+3. Edit your code's `data_location` file to point to your Google spreadsheet
 
 ## Step 1: create a public Google Sheet whose contents you control
 
@@ -32,11 +32,11 @@ Next, visit the [main Databuoy repository](https://github.com/sunlightlabs/datab
 
 You now have your own copy of the Databuoy code!
 
-## Step 3: Edit your copy of Databuoy's `spreadsheet_url` file to point to your Google spreadsheet
+## Step 3: Edit your copy of Databuoy's `data_location` file to point to your Google spreadsheet
 
 Now, all that's left to do is hook up your copy of Databuoy to your Google Sheet.
 
-First, click on the `spreadsheet_url` file:
+First, click on the `data_location` file:
 
 ![pick file](https://api.monosnap.com/rpc/file/download?id=b8PsXPTKwS4Q01VntK5Y4tY4e4GTrJ)
 ***
