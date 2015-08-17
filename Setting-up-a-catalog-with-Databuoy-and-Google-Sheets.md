@@ -6,7 +6,7 @@ This guide walks through creating a data catalog with Databuoy and Google Sheets
 
 ## Step 1: create a public Google Sheet whose contents you control
 
-Databuoy works by pulling in a data catalog from a spreadsheet, and Google Sheets makes collaborating on spreadsheets very easy (you can also use a [plain old CSV spreadsheet if you prefer](#)). Here is how to create your own data inventory Google Sheet that will work with Databuoy:
+Databuoy works by pulling in a data catalog from a spreadsheet, and Google Sheets makes collaborating on spreadsheets very easy (you can also use a [plain old CSV spreadsheet if you prefer](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-a-CSV)). Here is how to create your own data inventory Google Sheet that will work with Databuoy:
 
 First, [register](https://accounts.google.com/signUp?service=mail) for a Google account, then visit this [example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0).
 
