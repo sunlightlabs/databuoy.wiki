@@ -38,17 +38,22 @@ Now, all that's left to do is hook up your copy of Databuoy to your Google Sheet
 
 First, click on the `data_location` file:
 
-![pick file](https://api.monosnap.com/rpc/file/download?id=b8PsXPTKwS4Q01VntK5Y4tY4e4GTrJ)
+![pick file](https://api.monosnap.com/rpc/file/download?id=AbM9P5mbzWLHIsbiFZOnFk8DUEA2RQ)
 ***
 
 Next, click the pencil icon to edit that file:
 
-![pencil icon](https://api.monosnap.com/rpc/file/download?id=DywgUkCBYGgpwNSfg8f7E2BcfTSWP8)
+![pencil icon](https://api.monosnap.com/rpc/file/download?id=MPEOTDR30Hg3qk86twFvCDlOnnQZf9)
 ***
 
-Next, _replace_ the Google url in the text area with your spreadsheet's *published* URL (click [here](#) for help finding this), then save your changes by adding a commit message and clicking "Commit changes":
+Next, _replace_ the url in the text area with your spreadsheet's *published* URL (click [here](#) for help finding this):
 
-![commit message](https://api.monosnap.com/rpc/file/download?id=hdB0yXoCoVOF8KDL1B0AUyVvplfqSH)
+![replace Google Sheet URL](https://api.monosnap.com/rpc/file/download?id=THsVzl6714kn7ZC7dQYNveFx0ivqXL)
+***
+
+Then, save your changes by adding a commit message and clicking "Commit changes":
+
+![commit message](https://api.monosnap.com/rpc/file/download?id=qGCmxwdWN33EX83aotSQWEhc91PsHw)
 
 ## That's it!
 
