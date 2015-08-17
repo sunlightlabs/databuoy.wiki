@@ -22,7 +22,7 @@ Next, publish your Google spreadsheet to the web (from here on out, **this docum
 
 ## Step 2: fork the Databuoy repository
 
-Now that you have a public Google spreadsheet, you'll need your own copy of the Databuoy code to show users the data that spreadsheet holds.
+Now that you have a public Google spreadsheet, you'll need your own copy of the Databuoy code to show users the spreadsheet's contents.
 
 First, [join GitHub](https://github.com/join) if you don't have an account. Choose the free plan. **You must confirm your email address; otherwise you'll have to repeat this process**.
 
