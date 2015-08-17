@@ -20,4 +20,4 @@ No! The schema allows for datasets that are not public, so people can know about
 
 ### How do I start?
 
-Check out our setup guides for [developers]() and [non-developers](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets).
+Check out our setup guides for [developers](https://github.com/sunlightlabs/databuoy/wiki/Setup-(for-developers)) and [non-developers](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets).
