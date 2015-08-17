@@ -4,7 +4,7 @@ With Databuoy, [this spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mS
 
 ### What does it mean that Databuoy is spreadsheet-backed?
 
-Databuoy draws its data from a publicly viewable spreadsheet. Whenever that spreadsheet is updated, the website will be updated as well. That spreadsheet can either be in the form of a [Google Sheet](https://www.google.com/sheets/about/) (which updates automatically) or a `.csv` file (which must be manually updated on GitHub). 
+Databuoy draws its data from a publicly viewable spreadsheet. Whenever that spreadsheet is updated, the website will be updated as well. That spreadsheet can either be in the form of a [Google Sheet](https://www.google.com/sheets/about/) (which updates automatically) or a `.csv` file (which must be manually updated on GitHub). If you've got a [compliant data.json file](https://project-open-data.cio.gov/v1.1/schema/), Databuoy can also serve that.
 
 ### How does the website get online?
 
@@ -16,7 +16,7 @@ Yes! You should just make a copy [this example spreadsheet](https://docs.google.
 
 ### Do datasets need to be online for them to be in Databuoy?
 
-No! The schema allows for datasets that are not public — that way people can know about a dataset, even if they don't have access to its contents (that way, we can know that the police has a `list_of_criminals_unfit_for_public_circulation.xls` file, even if we can't see who's in it).
+No! The schema allows for datasets that are not public, so people can know about a dataset even if they don't have access to its contents (that way, we can know that the police has a `list_of_criminals_unfit_for_public_circulation.xls` file, even if we can't see who's in it).
 
 ### How do I start?
 
