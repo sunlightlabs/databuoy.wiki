@@ -12,7 +12,7 @@ Each row in the spreadsheet contains descriptive information about a dataset (bu
 
 ### Mandatory, Sometimes-Mandatory, and Non-Mandatory Fields
 
-The example spreadsheet is color-coded as follows:
+This is a big spreadsheet and you may be wondering which of the columns you need to fill out. The spreadsheet is color-coded to help you with that:
 
 | Column Header Color | Column Requirements     |
 | ------------------- | ----------------------- |
