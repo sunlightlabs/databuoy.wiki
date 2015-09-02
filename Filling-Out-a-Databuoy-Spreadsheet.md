@@ -4,6 +4,8 @@ To use Databuoy effectively, you need to fill out a spreadsheet with specificall
 
 The best way to set up a Databuoy-compatible spreadsheet is to visit our [example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) and then copy it (click 'file', then select 'make a copy'). From there, you can just start editing the spreadsheet. Replace the sample data with real stuff, and things should work.
 
+Although this example spreadsheet is hosted by Google, you can also download it and then manipulate it in Excel, Numbers, LibreOffice, or any other spreadsheet program. Using a Google Sheets version gives you nice colors, tooltips, and validation, though.
+
 Note: if you plan to use Google Sheets to store your own data, you'll need to [make it public](#). 
 
 ## How To Fill Out The Spreadsheet
@@ -30,12 +32,8 @@ In the schema, _distributions_ contain information about accessing actual data (
 
 There may be a case in which you have the same data in multiple forms; that is, two distributions of the same dataset. For example, you could have the same list of potholes in `.xslx` and `.csv` formats. If you want both of these distributions available in Databuoy, simply fill out one row as normal, then fill out _only the distribution columns_ of the next row. See the "Pothole Complaints" entries in the [sample spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) for an example of how to do this ([here's how multiple distributions will look online](http://localhost:8000/index.html?id=Department%20of%20Transportation-oinweru-779)).
 
-## What Are All These Columns
+## Where Did You Get These Columns From?
 
 The spreadsheet asks for certain types of information about each dataset ("[metadata](https://simple.wikipedia.org/wiki/Metadata)"), which are detailed in [Project Open Data Metadata Schema (v1.1)](https://project-open-data.cio.gov/v1.1/schema/). The spreadsheet contains short explanatory blurbs from that schema, but you may need to reference the real deal from time to time. 
 
 Note: Databuoy does not _fully_ implement the 1.1 schema, but it comes close.
-
-### Multiple distribution
-
-Although this example spreadsheet is hosted by Google, you can also download it and then manipulate it in Excel, Numbers, LibreOffice, or any other spreadsheet program. Using a Google Sheets version gives you nice colors, tooltips, and validation, though.
