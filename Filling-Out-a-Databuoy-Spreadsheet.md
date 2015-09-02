@@ -1,6 +1,6 @@
 To use Databuoy effectively, you need to fill out a spreadsheet with specifically named columns. This guide shows you how to do that.
 
-## Modifying An Example Spreadsheet
+## Getting a Starter Spreadsheet
 
 The best way to set up a Databuoy-compatible spreadsheet is to visit our [example spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) and then copy it (click 'file', then select 'make a copy'). From there, you can just start editing the spreadsheet. Replace the example rows with real ones, and things should work.
 
