@@ -20,21 +20,21 @@ The example spreadsheet is color-coded as follows:
 | Red                 | Mandatory if applicable |
 | Blue                | Not mandatory           |
 
-Supply as much data as you want, but make sure Databuoy makes no attempt to validate the spreadsheet against the metadata schema, and won't help you if you're looking to make sure that you're including the right fields.*
+Supply as much data per row as you want, but make sure that the purple columns are filled in. Databuoy makes no attempt to validate the spreadsheet against the metadata schema, and (beyond color coding) won't help you if you're looking to make sure that you're including the right fields.
+
+### What Is A Distribution?
+
+Distributions contain information about accessing actual data (as opposed to an index page that links out to the data or something like that). They're where you'll find a _direct download link_ to a particular dataset. You can supply information about a single distribution in one standard row of the spreadsheet by filling out the columns with headers prefixed by *distribution:*.
 
 ### Handling Multiple Distributions
 
-There may be a case in which you have the same data in multiple forms. Perhaps you have the same spreadsheet available in `.xslx` and `.csv` formats.
+There may be a case in which you have the same data in multiple forms; that is, two distributions of the same dataset. For example, you could have the same list of potholes in `.xslx` and `.csv` formats. If you want both of these distributions available in Databuoy, simply fill out one row as normal, then fill out _only the distribution columns_ of the next row. See the "Pothole Complaints" entries in the [sample spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) for an example of how to do this ([here's how it will look online](http://localhost:8000/index.html?id=Department%20of%20Transportation-oinweru-779)).
 
 ## What Are All These Columns
 
 The spreadsheet asks for certain types of information about each dataset ("[metadata](https://simple.wikipedia.org/wiki/Metadata)"), which are detailed in [Project Open Data Metadata Schema (v1.1)](https://project-open-data.cio.gov/v1.1/schema/). The spreadsheet contains short explanatory blurbs from that schema, but you may need to reference the real deal from time to time. 
 
 Note: Databuoy does not _fully_ implement the 1.1 schema, but it comes close.
-
-
-
-In the [example](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0), you can see that there are rows for "Restaurant Cleanliness Grades", "Bad Guy Hideout Locations", "Pothole Complaints", and "Zoning Applications".
 
 ### Multiple distribution
 
