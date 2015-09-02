@@ -8,7 +8,7 @@ Note: if you plan to use Google Sheets to store your own data, you'll need to [m
 
 ## How To Fill Out The Spreadsheet
 
-Each row in the spreadsheet contains descriptive information about a dataset (but does not contain the dataset itself). For each dataset — "Zoning Applications", for example — just fill out a row in the spreadsheet. If you've already [linked your spreadsheet with Databuoy](https://github.com/sunlightlabs/databuoy/wiki/Setting-up-a-catalog-with-Databuoy-and-Google-Sheets), it should show up on Databuoy immediately. If not, don't worry — you can link your spreadsheet later.
+Each row in the spreadsheet contains descriptive information about a dataset (but does not contain the dataset itself). For each dataset — "Zoning Applications", for example — just fill out a row in the spreadsheet.
 
 ### Mandatory, Sometimes-Mandatory, and Non-Mandatory Fields
 
