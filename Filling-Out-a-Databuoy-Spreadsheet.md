@@ -28,7 +28,7 @@ In the schema, _distributions_ contain information about accessing actual data (
 
 ### Handling Multiple Distributions
 
-There may be a case in which you have the same data in multiple forms; that is, two distributions of the same dataset. For example, you could have the same list of potholes in `.xslx` and `.csv` formats. If you want both of these distributions available in Databuoy, simply fill out one row as normal, then fill out _only the distribution columns_ of the next row. See the "Pothole Complaints" entries in the [sample spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) for an example of how to do this ([here's how it will look online](http://localhost:8000/index.html?id=Department%20of%20Transportation-oinweru-779)).
+There may be a case in which you have the same data in multiple forms; that is, two distributions of the same dataset. For example, you could have the same list of potholes in `.xslx` and `.csv` formats. If you want both of these distributions available in Databuoy, simply fill out one row as normal, then fill out _only the distribution columns_ of the next row. See the "Pothole Complaints" entries in the [sample spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) for an example of how to do this ([here's how multiple distributions will look online](http://localhost:8000/index.html?id=Department%20of%20Transportation-oinweru-779)).
 
 ## What Are All These Columns
 
