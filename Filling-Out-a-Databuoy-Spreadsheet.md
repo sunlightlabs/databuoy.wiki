@@ -22,7 +22,7 @@ This is a big spreadsheet and you may be wondering which of the columns you need
 
 Supply as much data per row as you want, but make sure that the purple columns are filled in. Databuoy makes no attempt to validate the spreadsheet against the metadata schema, and (beyond color coding) won't help you if you're looking to make sure that you're including the right fields.
 
-### What Is A Distribution And What Are These Distribution* Columns?
+### What Is A Distribution And What Are These Distribution:* Columns?
 
 In the schema, _distributions_ contain information about accessing actual data (as opposed to information about an index page that links out to the data or something like that). They're where you'll find a _direct download link_ to a particular dataset. You can supply information about a single distribution in one standard row of the spreadsheet by filling out the columns with headers prefixed by *distribution:*.
 
