@@ -32,7 +32,7 @@ In the schema, _distributions_ contain information about accessing actual data (
 
 There may be a case in which you have the same data in multiple forms; that is, two distributions of the same dataset. For example, you could have the same list of potholes in `.xslx` and `.csv` formats. If you want both of these distributions available in Databuoy, simply fill out one row as normal, then fill out _only the distribution columns_ of the next row. See the "Pothole Complaints" entries in the [sample spreadsheet](https://docs.google.com/spreadsheets/d/16bk6mScsXWpd-KX80Jn2Qzj1q_vyeFfCQBeWMdBi2nE/edit#gid=0) for an example of how to do this ([here's how multiple distributions will look online](http://localhost:8000/index.html?id=Department%20of%20Transportation-oinweru-779)).
 
-## Where Did You Get These Columns From?
+## Why Did Databuoy Pick These Columns?
 
 The spreadsheet asks for certain types of information about each dataset ("[metadata](https://simple.wikipedia.org/wiki/Metadata)"), which are detailed in [Project Open Data Metadata Schema (v1.1)](https://project-open-data.cio.gov/v1.1/schema/). The spreadsheet contains short explanatory blurbs from that schema, but you may need to reference the real deal from time to time. 
 
