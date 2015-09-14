@@ -61,4 +61,4 @@ Visit `replace_this_part_with_your_github_username.github.io/databuoy`, and you 
 
 ## What's next?
 
-Fill out your spreadsheet with information about your datasets! Click [here](#) for guidance on that front.
+Fill out your spreadsheet with information about your datasets! Click [here](http://centerforgov.gitbooks.io/dataset-inventory-guidelines/content/index.html) for guidance on that front.
